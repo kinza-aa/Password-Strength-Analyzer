@@ -12,7 +12,6 @@ This project is intended for educational purposes and demonstrates authenticatio
 
 Project Objectives
 The main objectives of this project were:
-
 To analyze passwords using different strength criteria.
 To identify commonly used and predictable passwords.
 To provide suggestions for improving password strength.
@@ -21,21 +20,19 @@ To understand secure password storage using hashing.
 To demonstrate OTP-based verification.
 To practice file handling and modular programming in C++.
 To develop a graphical interface for better usability.
+
 Features
 1. Password Strength Analysis
 The application evaluates passwords using five basic conditions:
-
 Minimum length of 8 characters
 At least one uppercase letter
 At least one lowercase letter
 At least one digit
 At least one special character
 Each satisfied condition contributes one point to the initial password score.
-
 The score ranges from 0 to 5.
 
 Password strength is classified as:
-
 0–2: Weak
 3–4: Medium
 5: Strong
@@ -43,22 +40,17 @@ These classifications are based on the project's educational scoring system.
 
 2. Weak Password Pattern Detection
 In addition to the basic requirements, the program checks for predictable password patterns.
-
 These include:
-
 Commonly used passwords
 Three consecutive repeated characters
 Sequential characters such as 123 or abc
 Reverse sequences such as 321 or cba
 The application applies score penalties when these patterns are detected.
-
 This helps demonstrate why a password that satisfies basic character requirements may still be predictable.
 
 3. Password Improvement Suggestions
 The console password analyzer provides suggestions based on the weaknesses detected.
-
 Examples include:
-
 Increase password length.
 Add uppercase or lowercase letters.
 Include numbers.
@@ -66,11 +58,10 @@ Add special characters.
 Avoid common passwords.
 Avoid repeated characters.
 Avoid predictable sequences.
-4. Email Validation
+
+5. Email Validation
 The application performs basic email format validation during registration.
-
 It checks for:
-
 Empty email addresses
 Missing @ symbols
 Multiple @ symbols
@@ -81,36 +72,28 @@ This is basic format validation and does not confirm whether an email address ac
 
 5. User Registration
 The registration process allows users to create accounts using an email address and password.
-
 The application:
-
 Validates the email format.
 Checks the password requirements.
 Confirms the entered password.
 Checks for an existing account.
 Generates a verification code.
 Registers the user after successful verification.
+
 6. Secure Password Hashing
 Passwords are stored using Argon2id through the libsodium library.
-
 Instead of saving the original password directly, the application generates a salted password hash.
-
 This allows the program to verify passwords without storing their original values in the user records.
-
 Password hashing improves stored credential protection, but it does not make the complete authentication system production-ready.
 
 7. Login Authentication
 Registered users can log in using their email address and password.
-
 The entered password is verified against the stored Argon2id hash.
-
 The application displays a success or failure message based on the verification result.
 
 8. OTP Verification
 The project includes a simulated six-digit OTP system.
-
 Features include:
-
 Cryptographically secure OTP generation
 Six-digit verification codes
 Five-minute expiration period
@@ -121,18 +104,13 @@ For demonstration purposes, OTP codes are displayed locally rather than delivere
 
 9. Forgot Password
 The application includes a demonstration password recovery process.
-
 The user enters a registered email address and completes simulated OTP verification before choosing a new password.
-
 The new password is checked against the password requirements and stored as an Argon2id hash.
-
 Because the OTP is displayed locally, this process does not provide real account ownership verification.
 
 10. File Handling
 The application uses local text files to store registered account information.
-
 File handling is used for:
-
 Saving new accounts
 Reading registered users
 Checking duplicate accounts
@@ -142,15 +120,12 @@ The project also explores temporary files and safer file replacement during pass
 
 11. Graphical User Interface
 A desktop GUI was developed using Qt Widgets.
-
 The interface includes:
-
 Password Analyzer
 Login
 Sign Up
 Forgot Password
 The GUI provides password input fields, buttons, verification dialogs, and password strength results.
-
 The original console application has also been preserved as part of the project.
 
 Technologies Used

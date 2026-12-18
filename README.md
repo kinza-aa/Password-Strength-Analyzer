@@ -420,18 +420,6 @@ We also learned how a console-based C++ application can be extended into a graph
 
 ---
 
-## 👩‍💻 Project Team
-
-This project was developed collaboratively by:
-
-- **Kinza Laiq**
-- **Hania Javed**
-- **Jawerya Farooque**
-- **Areesha Raza**
-
-The main programming and implementation work was carried out by Kinza Laiq, with discussions, feedback, and suggestions from the team.
-
----
 
 ## 📌 Project Status
 
